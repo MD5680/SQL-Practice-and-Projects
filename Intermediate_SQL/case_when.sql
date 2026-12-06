@@ -1,0 +1,8 @@
+-- Categorize employees based on salary using CASE WHEN.
+-- select *,
+--      case 
+--          when salary < 25000 then 'basic salary'
+--          when salary <= 80000 then 'medium salary'
+-- 	 else 'high salary'
+--      end as salary_category
+-- from mg_cloud
